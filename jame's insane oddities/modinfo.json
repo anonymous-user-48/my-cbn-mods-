@@ -4,7 +4,7 @@
     "id": "insane_oddities",
     "name": "jame's insane oddities",
     "authors": [ "Themadhatter" ],
-    "description": "a mod that dds some wierd weapons and attachments",
+    "description": "a mod that adds some wierd weapons and attachments",
     "category": "misc_additions",
     "dependencies": [ "bn" ]
   }
