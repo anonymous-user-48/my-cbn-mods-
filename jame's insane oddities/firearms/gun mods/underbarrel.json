@@ -1,7 +1,7 @@
 {
     "id": "u_sniper",
     "type": "GUNMOD",
-    "name": { "str": "underslung barret" },
+    "name": { "str": "underslung barret m82" },
     "description": "this ungodly attachment allows you to mount a sniper rifle under your primary weapon. ",
     "weight": "1500 g",
     "volume": "750 ml",
